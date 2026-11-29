@@ -1,46 +1,46 @@
 class Pycdc < Formula
   desc "Python bytecode (.pyc/.pyo) decompiler and disassembler (Python 2.0-3.15, CPython/PyPy)"
   homepage "https://github.com/ejfkdev/pycdc"
-  version "0.8.2"
+  version "0.8.3"
 
   on_macos do
     on_arm do
-      url "https://github.com/ejfkdev/pycdc/releases/download/v0.8.2/pycdc-aarch64-macos"
-      sha256 "baba4cde955fc30c36e8275c2d091a2fe852e03440c8559399f57c16f7bacf1c"
+      url "https://github.com/ejfkdev/pycdc/releases/download/v0.8.3/pycdc-aarch64-macos"
+      sha256 "3a0e11eb29b264540519132a97ef9e3d5aa1e7546ed7b4e3cac8c35b4e795593"
 
       resource "pycdas" do
-        url "https://github.com/ejfkdev/pycdc/releases/download/v0.8.2/pycdas-aarch64-macos"
-        sha256 "a7aeed99eb8cd298c1c5f9705b32824346ed06d25cee2b83ea8bd142c92b665c"
+        url "https://github.com/ejfkdev/pycdc/releases/download/v0.8.3/pycdas-aarch64-macos"
+        sha256 "a632c5e824d5748fb2e16e9b45339f2b702d3458a25df269717ba707d4d10be1"
       end
     end
     on_intel do
-      url "https://github.com/ejfkdev/pycdc/releases/download/v0.8.2/pycdc-x86_64-macos"
-      sha256 "bc3c36ba6a9847595adca2ef43cd0616159a5aeae02afcdff0dc29f67b4d4d2f"
+      url "https://github.com/ejfkdev/pycdc/releases/download/v0.8.3/pycdc-x86_64-macos"
+      sha256 "35afb97a9a8ffcfc78d15d3477f31eddd17c7244d7dceb1b5a5bdcc2abf0cd40"
 
       resource "pycdas" do
-        url "https://github.com/ejfkdev/pycdc/releases/download/v0.8.2/pycdas-x86_64-macos"
-        sha256 "81c24e01126361d647ba63cff1ab4b5dc5df78f9398772531250010b36f21410"
+        url "https://github.com/ejfkdev/pycdc/releases/download/v0.8.3/pycdas-x86_64-macos"
+        sha256 "1df25a85708b06d25a1a822d8d8542187c3ecf77759da5185c9829c42da79239"
       end
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ejfkdev/pycdc/releases/download/v0.8.2/pycdc-aarch64-linux"
-      sha256 "6d717ca386dfd03905c9d1adba2274672eed2a286c1345e19ad0f9fd9a4c5347"
+      url "https://github.com/ejfkdev/pycdc/releases/download/v0.8.3/pycdc-aarch64-linux"
+      sha256 "8c76288f8227cbec4fa2b0a2429eb4c65f1de46b39267280a9e92bff93b6f4dd"
 
       resource "pycdas" do
-        url "https://github.com/ejfkdev/pycdc/releases/download/v0.8.2/pycdas-aarch64-linux"
-        sha256 "3d45013086cfc01fc75667177c9d5af733028015c80e9a2d8d06f077fc674940"
+        url "https://github.com/ejfkdev/pycdc/releases/download/v0.8.3/pycdas-aarch64-linux"
+        sha256 "627fe29b04cdbe51c41f795f7749e66741cf190b2e928e4c976bb7d00d7c98cb"
       end
     end
     on_intel do
-      url "https://github.com/ejfkdev/pycdc/releases/download/v0.8.2/pycdc-x86_64-linux"
-      sha256 "d6ddaca319e78f74f196a9533e5144d48c4a7fe7723b895d4c4428febe2c9be8"
+      url "https://github.com/ejfkdev/pycdc/releases/download/v0.8.3/pycdc-x86_64-linux"
+      sha256 "6c45cc9b871344c0beae9b112317fef499de73c74f9608d6b2f39b46aced31ca"
 
       resource "pycdas" do
-        url "https://github.com/ejfkdev/pycdc/releases/download/v0.8.2/pycdas-x86_64-linux"
-        sha256 "04ee19b0f4b19472509f2da2e03857b9c66a680f265974318aa2a6557318cadd"
+        url "https://github.com/ejfkdev/pycdc/releases/download/v0.8.3/pycdas-x86_64-linux"
+        sha256 "05027aa1ba1d9c2cb37063b08373135822585691042ea988286f7a1d1afe275c"
       end
     end
   end
