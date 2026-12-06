@@ -1,27 +1,27 @@
 class Jscd < Formula
   desc "JavaScript .jsc (V8 code cache) decompiler written in Rust (Node 8.0-26.10, V8 5.8-14.6)"
   homepage "https://github.com/ejfkdev/jscd"
-  version "0.3.4"
+  version "0.3.5"
 
   on_macos do
     on_arm do
-      url "https://github.com/ejfkdev/jscd/releases/download/v0.3.4/jscd-v0.3.4-macos-arm64"
-      sha256 "eb30f65defe0f29b6a95e3e721d076bc9bb1c935e0630bffaae4631a19804d56"
+      url "https://github.com/ejfkdev/jscd/releases/download/v0.3.5/jscd-v0.3.5-macos-arm64"
+      sha256 "908c8528ea193a61793dba25709346cb4225764753e1ec7d37872b94c1ce3a01"
     end
     on_intel do
-      url "https://github.com/ejfkdev/jscd/releases/download/v0.3.4/jscd-v0.3.4-macos-amd64"
-      sha256 "36516a7956f9e9df73ca3c3a889e2f6cc9976a24d0e26eacf7b16e5948839194"
+      url "https://github.com/ejfkdev/jscd/releases/download/v0.3.5/jscd-v0.3.5-macos-amd64"
+      sha256 "b71ba94b63b7f7bdb6240c1aa56eb4138b64f7f8477328a94855eedd6dbd3de4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ejfkdev/jscd/releases/download/v0.3.4/jscd-v0.3.4-linux-arm64"
-      sha256 "0af8453353d174b2050e379a2d12ced5d738b62792fc9cfbc39f066d07af501f"
+      url "https://github.com/ejfkdev/jscd/releases/download/v0.3.5/jscd-v0.3.5-linux-arm64"
+      sha256 "3fe5ae33a5ee3b4fb9e35d50f0758c4509f7959e6704befc08f130593169496c"
     end
     on_intel do
-      url "https://github.com/ejfkdev/jscd/releases/download/v0.3.4/jscd-v0.3.4-linux-amd64"
-      sha256 "3ad834e016c6887da0025561cd5b3193f07712bc5a314e1030b15dc6df449da3"
+      url "https://github.com/ejfkdev/jscd/releases/download/v0.3.5/jscd-v0.3.5-linux-amd64"
+      sha256 "58797310caa19d4f516b95fc87d5fb3136fc212e96fe4750d5be77f901372c39"
     end
   end
 
