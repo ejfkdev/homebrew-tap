@@ -1,27 +1,27 @@
 class Dns < Formula
   desc "Multi-server DNS query CLI (concurrent, all record types, DoT/DoH/DoQ/HTTPDNS)"
   homepage "https://github.com/ejfkdev/dns"
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/ejfkdev/dns/releases/download/v0.4.0/dns-0.4.0-aarch64-apple-darwin"
-      sha256 "17c47a22da6e5dfb6fb87678ff9eca63df87586443ef6fdae2e66df06dd0c298"
+      url "https://github.com/ejfkdev/dns/releases/download/v0.5.0/dns-0.5.0-aarch64-apple-darwin"
+      sha256 "37800a87811ce8265af072bffc846e26e52faf5a484c1881edf7b100e84c2961"
     end
     on_intel do
-      url "https://github.com/ejfkdev/dns/releases/download/v0.4.0/dns-0.4.0-x86_64-apple-darwin"
-      sha256 "21496de62470ab5111b6febbe8c7fba406693db46d82aa7fca183d02ecdb1fc3"
+      url "https://github.com/ejfkdev/dns/releases/download/v0.5.0/dns-0.5.0-x86_64-apple-darwin"
+      sha256 "5a4d56ecf83daa2e4bf20130e1371b1d8996a36f6f1da5edf8ac3f981379e760"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ejfkdev/dns/releases/download/v0.4.0/dns-0.4.0-aarch64-unknown-linux-gnu"
-      sha256 "55a3a586f11cad77e5d86e6eea4c89163ec69673529dee978a7ad6eb57044253"
+      url "https://github.com/ejfkdev/dns/releases/download/v0.5.0/dns-0.5.0-aarch64-unknown-linux-gnu"
+      sha256 "9fbd2e6ea66f92ba3199d2f1fd90f9165943a65e76dc1928fae706291884bc9d"
     end
     on_intel do
-      url "https://github.com/ejfkdev/dns/releases/download/v0.4.0/dns-0.4.0-x86_64-unknown-linux-gnu"
-      sha256 "c97d3a6650e9ea243da6aa5cd1b4060c4d20af55e0148a078c03b27c67ff3db6"
+      url "https://github.com/ejfkdev/dns/releases/download/v0.5.0/dns-0.5.0-x86_64-unknown-linux-gnu"
+      sha256 "38589749edb7b2bac286fc6c25d776382fdc23bf2f1772b25098373725f3b360"
     end
   end
 
